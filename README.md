@@ -1,5 +1,13 @@
 ***Warning: this content is for programmers, but also for people with limited terminal or script-running capabilities, where this "programming" is not about math skills or advanced semantics - rather, if you know copy-paste, ask and follow direct steps, and can modify the text inside structures without breaking the "{", "}" and other syntax marks and positioning such as indentation - less trivially - is, you can easily get the work done. It's not about neccessarily qualified person, but about some effort, time and common sense of a menthality.***
 
+<br>
+
+![Laegna MCP Cover](Gfx/LaegnaMCPCover.png)
+
+<br>
+
+---
+
 # LaegnaAI-MCP
 
 Laegna AI easy coverage on MCP standard and usage.

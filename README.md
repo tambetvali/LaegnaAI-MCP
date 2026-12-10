@@ -177,3 +177,5 @@ This is now able to serve mcp service of your own, connecting to your personal d
 You can ask an AI how to serve, under your conditions such as *self-hosted*, *free* or *major provider*, and now here you are already on tracks of continuous use - machine can see immediately based on where it is and what you already have, which are the next step to get exact this thing running as a server, and to connect it;
 - it's useful to generate a small webpage where there is some about text and "Connect" button, or buttons for all your platforms (Android, PC, Laptop, Apple / linux-windows-etc.)
 - it's useful to RTFM NOW.
+
+This is the current [free server list](https://github.com/tambetvali/LaeGOS-AI/blob/main/StudyBook/freeserverlist.md) by Google AI.

@@ -178,4 +178,4 @@ You can ask an AI how to serve, under your conditions such as *self-hosted*, *fr
 - it's useful to generate a small webpage where there is some about text and "Connect" button, or buttons for all your platforms (Android, PC, Laptop, Apple / linux-windows-etc.)
 - it's useful to RTFM NOW.
 
-This is the current [free server list](https://github.com/tambetvali/LaeGOS-AI/blob/main/StudyBook/freeserverlist.md) by Google AI.
+This is the current [free server list](https://github.com/tambetvali/LaeGOS-AI/blob/main/StudyBook/freeserverlist.md) by Google AI, [complexity estimation](https://github.com/tambetvali/LaeGOS-AI/blob/main/StudyBook/ToolsFlashintro.md), [source reflection manual](https://github.com/tambetvali/LaeGOS-AI/blob/main/StudyBook/docsexample.py.md) and [LaGOS Example of SetUp](https://github.com/tambetvali/LaeGOS-AI/blob/main/LaGOS-MCP/Trivia/README.md).

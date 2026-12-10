@@ -2,6 +2,8 @@
 
 <br>
 
+<a id="main-content"></a>
+
 ![Laegna MCP Cover](Gfx/LaegnaMCPCover.png)
 
 <br>

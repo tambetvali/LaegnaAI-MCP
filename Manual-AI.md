@@ -1,0 +1,8 @@
+There is currently only an instruction as I go on with other iterations right now (ChatGPT lost blocks and took over 10 minutes which was kind of my limit for this task, because the main content exists and growth does not take exponent time):
+
+> Can you turn this to long manual, which iteratively builds the simplest syntax given here, extends it to topics only listed, explains the libraries, existing resources for knowledge, code or API's, online interfaces or plugin access the tools could use, and minimalist implementations with essential libraries as well as longer-term plans; keep associated topics together, but each branched chapter for example level 3 ###, could be turned into agile iteration card, so it starts with card data one can select for iteration, then continues with manual of that part; sometimes a manual is split into several tasks which could be ordered. User can read linearly, or create their implementation cards and choose from table of cards each time they need new task; altough the estimation is a few hours, with all the user specifics and even finding their materials - while few hours is already several 10-minute iterations or 20-minute ones, and keep this more flexible than agile standard says so that 5-30 minute card, single go of mind and matter, is selected and executed each time.
+>
+> Also, it's not only "flashcards" (i.e. instruction-plan), but also theoretic and other parts, where the iteration content is simply "study"; there could be management and planning and project leading small iterations of brainstrorming, for individuals and groups, but only if it does not make it harder-structured.
+>
+> Give this in three-backtick md code block not wysiwyg which was hard to copy, and write the whole book now.
+

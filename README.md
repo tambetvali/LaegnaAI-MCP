@@ -1,5 +1,9 @@
 Designers / Studios / Forms / UI development:
 - [Form](https://laegna-ai-extended-s-f03n.bolt.host/) to build it for your own link list and about, where you can add/remove items from UI and download results in various languages; links to free deployment analysis and basic implementation time estimations are given.
+  - As your needs grow, ***public remix*** feature is enabled for [project](https://lovable.dev/projects/02b0dd02-b869-432d-881c-c65636c2b2d7/remix).
+    - You clone it;
+      - In Chat of you Clone, you describe what you directly add to MCP plugins or this form to allow user to add more features.
+      - You can pay bolt.new to create more advanced implementations.
 
 ---
 

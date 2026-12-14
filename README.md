@@ -8,6 +8,9 @@ Designers / Studios / Forms / UI development:
 # [Miniature Laegna AI MCP Development Studio](https://ironwright.genvibe.app/) was built by GenVibe based on [second task](https://github.com/tambetvali/LaegnaAI-MCP/blob/main/Gfx/Interactive/InstructionLaegnaMCPStudio.md).
 - To properly finish and set it up, might need administrative abilities; send me feedback as well to polish it and fix possible bugs or lacks!
 
+See also:
+- [SpiReatonConnector](https://github.com/tambetvali/SpiReatonConnector)
+
 ---
 
 ***Warning: this content is for programmers, but also for people with limited terminal or script-running capabilities, where this "programming" is not about math skills or advanced semantics - rather, if you know copy-paste, ask and follow direct steps, and can modify the text inside structures without breaking the "{", "}" and other syntax marks and positioning such as indentation - less trivially - is, you can easily get the work done. It's not about neccessarily qualified person, but about some effort, time and common sense of a menthality.***
